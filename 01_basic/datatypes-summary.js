@@ -29,6 +29,8 @@ console.log(id === anotherId)
 //     age: 22
 // }
 
-// const MyFunction = funcation(){
-//     console.log("Hello word");
-// }
+const MyFunction = function(){
+    console.log("Hello word");
+}
+
+console.log(typeof MyFunction)
